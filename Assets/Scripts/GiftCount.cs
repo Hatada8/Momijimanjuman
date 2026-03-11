@@ -8,7 +8,7 @@ public class GiftCount : MonoBehaviour
     public static GiftCount Instance;
     public TextMeshProUGUI giftCountText;
 
-    private int giftCount = 0;
+    public int giftCount = 0;
     private List<string> givenNPCNames = new List<string>();
 
     void Awake()
@@ -43,12 +43,11 @@ public class GiftCount : MonoBehaviour
 
     public void AddGiftCount(string npcName)
     {
-        if (!givenNPCNames.Contains(npcName))
-        {
-            givenNPCNames.Add(npcName);
-            giftCount++;
-            UpdateUI();
-        }
+        if (HasGivenTo(npcName)) return;
+        
+        givenNPCNames.Add(npcName);
+        giftCount++;
+        UpdateUI();
     }
     
     public bool HasGivenTo(string npcName)

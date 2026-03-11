@@ -66,9 +66,11 @@
     <Compile Include="Assets\Scripts\OnKeyPress_ChangeAnimation_Parametes.cs" />
     <Compile Include="Assets\Scripts\OnKeyPress_MoveSprite.cs" />
     <Compile Include="Assets\Scripts\GiftCount.cs" />
+    <Compile Include="Assets\Scripts\NPCItemSpawner.cs" />
     <Compile Include="Assets\Scripts\OnKeyPress_ChangeAnime.cs" />
     <Compile Include="Assets\Scripts\DoorMove.cs" />
     <Compile Include="Assets\Scripts\DontDestroy.cs" />
+    <Compile Include="Assets\Scripts\TimerManager.cs" />
     <Compile Include="Assets\Scripts\NewBehaviourScript.cs" />
     <Compile Include="Assets\Scripts\PlayerSpawn.cs" />
     <Compile Include="Assets\Scripts\TalkManager.cs" />

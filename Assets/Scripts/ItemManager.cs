@@ -61,6 +61,7 @@ public class ItemManager : MonoBehaviour
         else
         {
             Destroy(gameObject);
+            return;
         }
         ownedItems.Add(momijiManjuSprite);  //もみじまんじゅうを持っている。
         currentIndex = 0;
